@@ -10,4 +10,6 @@ plt.boxplot(data)
 
 plt.show()
 
+data
+
 ![image](https://github.com/01fe21bec104-N/Python-for-ML/assets/131392455/f4800ca3-9cf9-4ba9-bb4f-9283cb2cb194)
