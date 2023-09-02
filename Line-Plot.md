@@ -78,7 +78,7 @@ plt.plot(x,y2,color='y',linestyle='-.',linewidth=3)
 
 plt.show()
 
-4)import numpy as np
+5)import numpy as np
 
 x=np.arange(1,11)
 
@@ -96,7 +96,7 @@ plt.plot(x,y2,color='y',linestyle='-.',linewidth=3)
 
 plt.show()
 
-5)import numpy as np
+6)import numpy as np
 
 x=np.arange(1,11)
 
