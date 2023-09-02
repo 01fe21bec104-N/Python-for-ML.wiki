@@ -1,4 +1,4 @@
-x=5
+1)x=5
 
 y="john"
 
@@ -26,4 +26,19 @@ y=input("enter the string")
 print(y)
 
 type(x)
+
+
+
+2)a=67
+
+b="padma"
+
+c=45.5
+
+print(type(a))
+
+print(type(b))
+
+print(type(c))
+
 
