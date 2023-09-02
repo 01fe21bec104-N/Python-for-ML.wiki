@@ -68,4 +68,3 @@ plt.show()
 
 ![image](https://github.com/01fe21bec104-N/Python-for-ML/assets/131392455/7f67a3c5-b25e-4681-bb08-bf64ecfa3baa)
 
-6)
